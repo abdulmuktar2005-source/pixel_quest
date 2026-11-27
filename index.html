@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111c29">
+  <link rel="icon" type="image/png" href="./assets/art/tile_0151.png">
+  <title>Pixel Quest</title>
+  <script type="module" crossorigin src="./assets/index-C8vvxUfR.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DCwdAdDF.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand"><span aria-hidden="true">◆</span> Pixel Quest</div>
+      <div class="actions">
+        <button id="mute" type="button" aria-pressed="false">Sound on</button>
+        <button id="pause" type="button" hidden>Pause</button>
+      </div>
+    </header>
+    <section class="stage" aria-label="Pixel Quest game">
+      <div id="game"></div>
+      <div id="hud" hidden>
+        <div><small>LEVEL</small><strong id="level"></strong></div>
+        <div><small>COINS</small><strong id="coins">0</strong></div>
+        <div><small>LIVES</small><strong id="lives">3</strong></div>
+        <div><small>SCORE</small><strong id="score">0</strong></div>
+      </div>
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <p id="eyebrow">A THREE-LEVEL PLATFORM ADVENTURE</p>
+          <h1 id="heading">Pixel<br>Quest</h1>
+          <p id="message">Restore the trail beacons. Collect coins, leap across gaps, and stomp enemies from above.</p>
+          <div class="menu-actions">
+            <button id="primary" type="button" disabled>Loading…</button>
+            <button id="secondary" type="button" hidden></button>
+          </div>
+        </div>
+      </div>
+      <div id="toast" role="status" hidden>Checkpoint reached</div>
+    </section>
+    <footer aria-label="Keyboard controls">
+      <span><kbd>A</kbd> <kbd>D</kbd> or <kbd>←</kbd> <kbd>→</kbd> Move</span>
+      <span><kbd>Space</kbd> / <kbd>W</kbd> / <kbd>↑</kbd> Jump</span>
+      <span><kbd>Esc</kbd> Pause</span>
+      <span><kbd>R</kbd> Restart level</span>
+    </footer>
+  </main>
+</body>
+</html>
